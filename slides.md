@@ -114,7 +114,7 @@ Implemented a robust VM system with
 
 - Implemented a comprehensive interrupt handling mechanism (IRQs) for `asynchronous I/O`.
 - `Timer Multiplexing` to handle multiple timer events.
-- Developed a preemptive, `priority-based scheduler with aging`.
+- Developed a preemptive, `priority-based scheduler with aging` that managed multiple user process and handled some `POSIX signals`.
 
 > Skills: C, ARM Assembly, ARMv8-A, OS Kernel Development
 
