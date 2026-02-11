@@ -15,7 +15,7 @@ struct Profile yu_siou = {
   .name = "Yu-Siou (Eric) Lin",
   .title = "Graduate | MIPLab | CS | NYCU"
   .skills = "C, C++, Python, Lua, Git, Linux, Neovim"
-  .passions = "Problem Solving, Continuous Learning"
+  .passions = "Problem Solving,  Lifelong Learning"
   .goals = "Contributing to Impactful Projects"
 };
 ```
